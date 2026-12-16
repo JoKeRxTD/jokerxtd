@@ -9,7 +9,7 @@ Full Stack Web Developer & Discord Bot Developer
 * 🌍  Based in England (UK)
 * 🖥️  See my portfolio at [My Portfolio](https://tomdev.xyz)
 * ✉️  You can contact me at [contact@tomdev.xyz](https://tomdev.xyz/contact)
-* 🚀  Currently working on [Conflict Roleplay](https://discord.gg/uuYdafHBNv) / [tomdev.xyz](https://tomdev.xyz)
+* 🚀  Currently working on [Revision V](https://revisionv.tomdev.xyz) / [tomdev.xyz](https://tomdev.xyz)
 * 🧠  Learning How to create a fully custom FiveM & RedM Framework
 * 🤝  I'm open to collaborating on any of my projects, Just get in contact
 * ⚡  Why so serious?!
@@ -20,9 +20,17 @@ Full Stack Web Developer & Discord Bot Developer
 <a href="https://www.x.com/jokerxhd" target="_blank" rel="noreferrer">
   <img src="https://img.shields.io/twitter/follow/jokeerxhd?logo=twitter&style=for-the-badge&color=a855f7&labelColor=181824"/>
 </a>
-<a href="https://www.twitch.tv/jokeerxhd" target="_blank" rel="noreferrer">
+<a href="https://www.twitch.tv/jokeerxhd" target="_blank" rel="noreferrer" height="450">
   <img src="https://img.shields.io/twitch/status/jokeerxhd?logo=twitchsx&style=for-the-badge&color=a855f7&labelColor=181824&label=TWITCH+STATUS" />
 </a>
+
+## Tomdev
+
+
+<a href="https://tomdev.xyz/profile/116730818822537225" target="_blank" rel="noopener">
+  <img src="https://tomdev.xyz/profile/116730818822537225/card.png" alt="! &lt;JoKeR/&gt;'s player card" width="260">
+</a>
+
 
 ## Skills
 
@@ -61,7 +69,3 @@ Full Stack Web Developer & Discord Bot Developer
     </a>
   </li>
 </ul>
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/jokerxtd/count.svg?"  />
-</div>
