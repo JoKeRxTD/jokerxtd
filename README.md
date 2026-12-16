@@ -24,7 +24,7 @@ Full Stack Web Developer & Discord Bot Developer
   <img src="https://img.shields.io/twitch/status/jokeerxhd?logo=twitchsx&style=for-the-badge&color=a855f7&labelColor=181824&label=TWITCH+STATUS" />
 </a>
 
-## Tomdev
+## Tomdev [[Hosted @ tomdev.xyz](https://tomdev.xyz/profile)]
 
 
 <a href="https://tomdev.xyz/profile/116730818822537225" target="_blank" rel="noopener">
