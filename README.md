@@ -28,7 +28,7 @@ Full Stack Web Developer & Discord Bot Developer
 
 
 <a href="https://tomdev.xyz/profile/116730818822537225" target="_blank" rel="noopener">
-  <img src="https://tomdev.xyz/profile/116730818822537225/card.png" alt="! &lt;JoKeR/&gt;'s player card" width="260">
+  <img src="https://tomdev.xyz/profile/116730818822537225/card.png" alt="! &lt;JoKeR/&gt;'s player card" width="550">
 </a>
 
 
